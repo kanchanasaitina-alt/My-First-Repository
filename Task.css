@@ -1,0 +1,227 @@
+.im{
+    background-image: url(ASSET/girl\ image.jpg);
+    width: 100%;
+    height:500px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  
+}
+.con{
+    background-color: white;
+    width: 300px;
+    height: 300px;
+    opacity: 0.8;
+    position: relative;
+    left:500px;
+    bottom: 25px;
+    text-align: center;
+
+}
+.p{
+    color:black;
+}
+.W{
+    color:black;
+}
+.h1{
+    color: white;
+    position: relative;
+    left: 15px;
+    bottom: 10px;
+}
+.lit{
+    color: white;
+    display: flex;
+    gap: 10px;
+}
+
+.to1 i{
+   
+   width: 200px;
+   height: 20px;
+   position: relative;
+   left: 8px;
+}
+  
+
+.to2 i{
+   
+     width: 200px;
+    height: 20px;
+}
+.to3 i{
+   
+    width: 200px;
+    height: 20px;
+    
+    
+}
+.total{
+      width: 100%;
+      height: 200px;
+      background-color: white;
+      display: flex;
+      gap: 5px;   
+      padding:50px;
+     
+      
+}
+.home{
+    position: relative;
+    left: 650px;
+}
+.Live{
+   position: relative;
+   left:700px ;
+}
+.Demo{
+   position: relative;
+   left: 750px;
+}
+.buy{
+   position: relative;
+   left: 800px;
+   border: 2px solid white;
+   padding:5px;
+}
+.icons{
+    display: flex;
+    position: relative;
+    left: 1150px;
+  
+   gap:5px;
+}
+.span{
+    margin-left:8px;
+}
+.list1{
+    list-style: none;
+    position: relative;
+    left: 100px;
+}
+.read{
+    position: relative;
+    left:140px;
+}
+.dash{
+     position: relative;
+    left:140px;
+}
+.third{
+    background-color: rgb(226, 223, 223);
+    width: 100%;
+    height:330px ;
+    text-align: center;
+    padding: 10px;
+   
+}
+.third total{
+    display: flex;
+}
+
+
+
+.pa{
+    color: white;
+}
+
+.fa-brands fa-facebook i{
+
+    font-size: 20px;
+}
+.font{
+    font-size:20px ;
+    position: relative;
+    left: 100px;
+}
+.fonts{
+    font-size: 25px;
+    color: white;
+}
+.font2{
+    color: white;
+   
+}
+.three{
+    background-color: rgb(219, 219, 219);
+    width: 100%;
+    height:600px;
+    text-align: center;
+    padding: 10px;
+}
+.four{
+    background-color: black;
+    width: 50%;
+    height: 400px;
+    color: white;
+    text-align: center;
+}
+.button{
+    padding: 5px;
+    border: 2px  solid white;
+    background-color: black;
+    color: white;
+    position: relative;
+    left: 190px;
+    top: 70px;
+}
+.fourpart{
+    background-image: url(ASSET/part.jpg);
+    width: 50%;
+    height:400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.part{
+    display: flex;
+}
+.one{
+    display: flex;
+    gap:10px;
+    position: relative;
+    left: 280px;
+    top:40px;
+}
+.one1{
+    background-image: url(ASSET/land.jpg);
+    width: 240px;
+    height:300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-size: large;
+}
+.one2{
+    background-image: url(ASSET/lands.jpg);
+     width: 240px;
+    height:300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-size: large;
+
+}
+.one3{
+     background-image: url(ASSET/landsc.jpg);
+     width: 240px;
+    height:300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-size: large;
+}
+.class{
+    position: relative;
+    top: 70px;
+    left:50px;
+}
+.clas{
+     position: relative;
+    top: 70px;
+    left:100px;
+}
